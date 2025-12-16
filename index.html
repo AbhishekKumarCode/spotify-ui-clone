@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="utility.css">
+  <link rel="shortcut icon" href="/assets/svgs/Primary_Logo_Green_RGB.svg" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+  <div class="header invert">
+    <div class="logo">
+      <img src="/assets/svgs/logo.svg" alt="Logo">
+    </div>
+    <div class="search flex">
+      <div class="home "><a href="#"><img src="/assets/svgs/home.svg" alt="home"></a></div>
+      <div class="search-bar flex">
+        <div class="search-icon icon"><a href="#"><img src="/assets/svgs/search.svg" alt="search-icon"></a></div>
+        <div class="seperator"></div>
+        <div class="browse icon"><a href="#"><img src="/assets/svgs/browse.svg" alt="browse"></a></div>
+
+      </div>
+    </div>
+    <div class="navi">
+      <div class="prem-btn"><a href="#">Explore Premium</a></div>
+      <div class="inst-app"><a href="#"><img src="/assets/svgs/install.svg" alt="install">Install App</a></div>
+      <div class="notif"><a href="#"><img src="/assets/svgs/notif.svg" alt=""></a></div>
+      <div class="group"><a href="#"><img src="/assets/svgs/group.svg" alt=""></a></div>
+      <div class="profile"><a href="#"><img src="/assets/profile png.jfif" alt=""></a></div>
+    </div>
+  </div>
+  
+  <div class="body-container flex">
+    <div class="left border">
+
+      <!-- left section header  -->
+      <div class="sticky">
+        <div class="left-header">
+          <!-- Navbar -->
+          <h1>Your Library</h1>
+          <div class="con-btn flex">
+            <div class="add-song"><a href="#"><img src="/assets/svgs/add-songs.svg" alt=""></a></div>
+            <div class="expand"><a href="#"><img src="/assets/svgs/expand.svg" alt=""></a></div>
+          </div>
+        </div>
+        <div class="left-content">
+          <!-- controls -->
+          <div class="cont" style="font-size: 14px;">
+            <span>Playlists</span>
+            <span> Artists</span>
+            <span>Albums</span>
+          </div>
+          <div class="filters flex">
+            <a href="#"><img src="/assets/svgs/search.svg" alt="filter-search"></a>
+            <a href="#" class="flex">Recents <img src="/assets/svgs/sort.svg" alt=""></a>
+          </div>
+        </div>
+      </div>
+      <!-- playlist-lib cards -->
+      <div class="playlist_cards">
+        <div class="cards flex">
+          <img src="/assets/playlists/like_ply.jpg" alt="like_ply">
+          <div class="text">
+            <h3>Liked Songs</h3>
+            <p>Playlist • 91 Songs</p>
+          </div>
+        </div>
+        <div class="cards flex">
+          <img src="/assets/playlists/Repeat.jfif" alt="like_ply">
+          <div class="text">
+            <h3>On Repeat</h3>
+            <p>Playlist • Spotify</p>
+          </div>
+        </div>
+        <div class="cards flex">
+          <img src="/assets/playlists/metro.jfif" alt="like_ply" style="border-radius: 50%;">
+          <div class="text">
+            <h3>Metro Boomin</h3>
+            <p>Artist • Spotify</p>
+          </div>
+        </div>
+        <div class="cards flex">
+          <img src="/assets/playlists/ab67616d00001e026ed9aef791159496b286179f.jfif" alt="like_ply">
+          <div class="text">
+            <h3>METRO BOOMING PRESENTS...</h3>
+            <p>Playlist • THANATOS</p>
+          </div>
+        </div>
+        <div class="cards flex">
+          <img src="/assets/playlists/chandni.jfif" alt="like_ply">
+          <div class="text">
+            <h3>chaandni</h3>
+            <p>Playlist • sufr</p>
+          </div>
+        </div>
+        <div class="cards flex">
+          <img src="/assets/playlists/dil fek.jfif" alt="like_ply">
+          <div class="text">
+            <h3>Dil fenk ke marunga</h3>
+            <p>EP • wolf.cryman</p>
+          </div>
+        </div>
+        <div class="cards flex">
+          <img src="/assets/playlists/heeriye.jfif" alt="like_ply">
+          <div class="text">
+            <h3>Heeriye</h3>
+            <p>Single • Karun</p>
+          </div>
+        </div>
+        <div class="cards flex">
+          <img src="/assets/playlists/mrignini1.jfif" alt="like_ply">
+          <div class="text">
+            <h3>Mrignaini</h3>
+            <p>Single • Karun</p>
+          </div>
+        </div>
+        <div class="cards flex">
+          <img src="/assets/playlists/yezdi.jfif" alt="like_ply">
+          <div class="text">
+            <h3>Yezdi</h3>
+            <p>Single • Nanku</p>
+          </div>
+        </div>
+        <div class="cards flex">
+          <img src="/assets/playlists/cover-play/qubool hai.jfif" alt="like_ply">
+          <div class="text">
+            <h3>Qabool Hai(Deluxe)</h3>
+            <p>Album • Karun</p>
+          </div>
+        </div>
+        <div class="cards flex">
+          <img src="/assets/playlists/hoods.webp" alt="like_ply">
+          <div class="text">
+            <h3>Hoods</h3>
+            <p>Playlist • THANATOS</p>
+          </div>
+        </div>
+        <div class="cards flex">
+          <img src="/assets/playlists/cover-play/cfm.jfif" alt="like_ply">
+          <div class="text">
+            <h3>Cry For Me</h3>
+            <p>Playlist • Weekend</p>
+          </div>
+        </div>
+        <div class="cards flex">
+          <img src="/assets/playlists/luther.jfif" alt="like_ply">
+          <div class="text">
+            <h3>GNX</h3>
+            <p>Playlist • Kendrick Lamar</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- mid section -->
+    <div class="mid border">
+      <!-- controls -->
+      <div class="media-filters">
+        <button class="pill active">All</button>
+        <button class="pill">Music</button>
+        <button class="pill">Podcasts</button>
+      </div>
+
+      <div class="main-sec ">
+
+
+        <!-- Mid main playlists -->
+        <div class="playlist-grid">
+          <div class="playlist-tile">
+            <img src="/assets/playlists/Repeat.jfif" alt="On Repeat">
+            <span>On Repeat</span>
+          </div>
+
+          <div class="playlist-tile">
+            <img src="/assets/playlists/achanak.jfif" alt="Achanak se">
+            <span>Achanak se 😔</span>
+          </div>
+
+          <div class="playlist-tile">
+            <img src="/assets/playlists/phonk.webp" alt="Phonk">
+            <span>TOP 50 PHONK SONGS OF 2025 – MOST POPULAR...</span>
+          </div>
+
+          <div class="playlist-tile">
+            <img src="/assets/playlists/until f.jfif" alt="Mix">
+            <span>Until I Found You</span>
+          </div>
+
+          <div class="playlist-tile">
+            <img src="/assets/playlists/like_ply.jpg" alt="Liked Songs">
+            <span>Liked Songs</span>
+          </div>
+
+          <div class="playlist-tile">
+            <img src="/assets/playlists/hoods.webp" alt="HOODS">
+            <span>HOODS</span>
+          </div>
+
+          <div class="playlist-tile">
+            <img src="/assets/playlists/chandni.jfif" alt="chaandni">
+            <span>chaandni</span>
+          </div>
+
+          <div class="playlist-tile">
+            <img src="/assets/playlists/Rescue.jfif" alt="rescue">
+            <span>Rescue Mission</span>
+          </div>
+        </div>
+        <div class="title-mid">
+          <div class="title-text">
+            <p>Best for</p>
+            <h2>THANATOS</h2>
+          </div>
+          <a href="#" class="show-all">Show all</a>
+        </div>
+
+        <!-- Add more cards as needed -->
+      </div>
+      <div class="mid-play-card">
+        <div class="play-card">
+          <img src="/assets/playlists/cover-play/discover .jpg" alt="discover">
+          <p>Your shortcut to hidden gems, deep cuts, and...</p>
+        </div>
+        <div class="play-card">
+          <img src="/assets/playlists/cover-play/dailymix1.jpg" alt="dm1">
+          <p>Diljit Dosanjh, Jasleen Royal, Karan Aujla and more</p>
+        </div>
+        <div class="play-card">
+          <img src="/assets/playlists/cover-play/dailymix2.jpg" alt="dm2">
+          <p>Nanku, Karun, wolf.cryman and more</p>
+        </div>
+        <div class="play-card">
+          <img src="/assets/playlists/cover-play/thistravis.jpg" alt="dm2">
+          <p>This is Travis Scott</p>
+        </div>
+        <div class="play-card">
+          <img src="/assets/playlists/cover-play/cfm.jfif" alt="dm2">
+          <p>Hurry Up Tomorrow</p>
+        </div>
+        <div class="play-card">
+          <img src="/assets/playlists/cover-play/allstars.jpg" alt="dm2">
+          <p>Black Panther The Album Music From...</p>
+        </div>
+        <div class="play-card">
+          <img src="/assets/playlists/travis.webp" alt="dm2">
+          <p>Best of Travis Scott</p>
+        </div>
+
+      </div>
+      <div class="title-mid space">
+        <div class="title-text">
+          <p>Inspired by your recent activity</p>
+          <h2>Reccomended for today</h2>
+        </div>
+        <a href="#" class="show-all">Show all</a>
+      </div>
+      <div class="mid-play-card">
+        <div class="play-card">
+          <img src="/assets/playlists/cover-play/qubool hai.jfif" alt="discover">
+          <p>Qabool hai(Deluxe)</p>
+        </div>
+        <div class="play-card">
+          <img src="/assets/playlists/cover-play/fareebi.jfif" alt="dm1">
+          <p>Farebi</p>
+        </div>
+        <div class="play-card">
+          <img src="/assets/playlists/cover-play/ffh.jfif" alt="dm2">
+          <p>Far From Over</p>
+        </div>
+        <div class="play-card">
+          <img src="/assets/playlists/cover-play/dilfek.jfif" alt="dm2">
+          <p>Dil fenk ke marunga 2</p>
+        </div>
+        <div class="play-card">
+          <img src="/assets/playlists/cover-play/tripleog.jfif" alt="dm2">
+          <p>Triple OG</p>
+        </div>
+        <div class="play-card">
+          <img src="/assets/playlists/cover-play/bw.jfif" alt="dm2">
+          <p>Nanda Devi Express</p>
+        </div>
+        <div class="play-card">
+          <img src="/assets/playlists/tmn.jfif" alt="dm2">
+          <p>HEROS & VILLAINS</p>
+        </div>
+      </div>
+    </div>
+    <!-- right section -->
+    <div class="right border">
+      <div class="scroll-sec">
+
+        <div class="video-container">
+          <video src="/assets/canvas vid/Untitled design.mp4" autoplay loop muted playsinline></video>
+          <div class="overlay-text">
+            <h3>chaandni</h3>
+          </div>
+          <div class="song-info">
+            <div class="text">
+              <h3>chaandni</h3>
+              <p>sufr, Adil</p>
+            </div>
+            <div class="like"><a href="#"><img src="/assets/svgs/like.svg" alt="likee"></a></div>
+          </div>
+
+        </div>
+
+
+        <div class="about-artist">
+          <div class="artist-image-container">
+            <img src="/assets/artist/sufr.jfif" alt="artist background" />
+            <h3>About the artist</h3>
+          </div>
+
+          <div class="artist-text">
+            <div class="txt">
+
+              <h4>sufr</h4>
+              <p>84,733 monthly listeners</p>
+              <p>memoirs</p>
+            </div>
+            <button>Follow</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <!-- playback controlss -->
+  <div class="playback">
+    <div class="left-cnt">
+      <div class="song-cover"><img src="assets/playlists/chandni.jfif" alt="song-cover"></div>
+      <div class="song-text">
+
+        <h3>chaandni</h3>
+        <p>sufr, Adil</p>
+      </div>
+      <div class="pb-like">
+
+        <img src="assets/svgs/like.svg" alt="like">
+      </div>
+    </div>
+    <div class="main-cnt">
+      <div class="controls">
+        <img src="/assets/playback svgs/shuffle.svg" alt="shuffle">
+        <img src="/assets/playback svgs/back.svg" alt="backward">
+        <img src="/assets/playback svgs/play.svg" alt="play" class="play-btn">
+        <img src="/assets/playback svgs/forward.svg" alt="forward">
+        <img src="/assets/playback svgs/repeat.svg" alt="repeat">
+      </div>
+      <div class="progress-bar">
+        <span class="current-time">0:48</span>
+        <div class="bar-container">
+          <div class="bar-fill"></div>
+        </div>
+        <span class="total-time">3:15</span>
+      </div>
+    </div>
+
+    <div class="right-cnt">
+      <div class="right-controls">
+        <img src="/assets/playback svgs/now-p.svg" alt="Now Playing">
+        <img src="/assets/playback svgs/lyrics.svg" alt="Lyrics">
+        <img src="/assets/playback svgs/queue.svg" alt="Queue">
+        <img src="/assets/playback svgs/connect.svg" alt="Device">
+        <img src="/assets/playback svgs/volume.svg" alt="Volume">
+        <div class="volume-bar">
+          <div class="volume-fill"></div>
+        </div>
+        <img src="/assets/playback svgs/miniplayer.svg" alt="miniplayer">
+        <a href="#">
+
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-fullscreen"
+          viewBox="0 0 16 16">
+          <path
+          d="M1.5 1a.5.5 0 0 0-.5.5v4a.5.5 0 0 1-1 0v-4A1.5 1.5 0 0 1 1.5 0h4a.5.5 0 0 1 0 1zM10 .5a.5.5 0 0 1 .5-.5h4A1.5 1.5 0 0 1 16 1.5v4a.5.5 0 0 1-1 0v-4a.5.5 0 0 0-.5-.5h-4a.5.5 0 0 1-.5-.5M.5 10a.5.5 0 0 1 .5.5v4a.5.5 0 0 0 .5.5h4a.5.5 0 0 1 0 1h-4A1.5 1.5 0 0 1 0 14.5v-4a.5.5 0 0 1 .5-.5m15 0a.5.5 0 0 1 .5.5v4a1.5 1.5 0 0 1-1.5 1.5h-4a.5.5 0 0 1 0-1h4a.5.5 0 0 0 .5-.5v-4a.5.5 0 0 1 .5-.5" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+
+</html>
